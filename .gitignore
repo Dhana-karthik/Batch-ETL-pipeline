@@ -1,0 +1,6 @@
+.env
+data/
+*.log.env
+data/
+*.log
+__pycache__/
