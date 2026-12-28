@@ -1,26 +1,18 @@
-#load 
-import os
-os.environ["TZ"]="UTC"
-from pyspark.sql import SparkSession
+import os 
+os.environ["TZ"] = "UTC"
+import logging 
+from databricks.connect import DatabricksSession
 
-
-spark = (
-    SparkSession.builder
-    .config("spark.sql.session.timeZone", "UTC")
-    .getOrCreate()
-)
-OUTPUT_PATH="data/github_repo"
+logger = logging.getLogger(__name__)
+TABLE_NAME = "workspace.default.git_repo_datasets"
 
 def load(df):
-        
+    spark = DatabricksSession.builder.profile("DEFAULT").serverless().getOrCreate()
+    spark.conf.set("spark.sql.session.timeZone", "UTC")
+
     spark_df = spark.createDataFrame(df)
-    spark_df.write.mode("overwrite").parquet(OUTPUT_PATH)
-    spark.read.parquet(OUTPUT_PATH).show()
+    logging.info("storing the dataset as spark dataframe ")
+    spark_df.write.mode("overwrite").saveAsTable(TABLE_NAME)
+    spark.table(TABLE_NAME).show()
 
-''' if __name__ == "__main__":
-        
-        load(transform(extract(df)))
-
-
-
-'''
+    return TABLE_NAME

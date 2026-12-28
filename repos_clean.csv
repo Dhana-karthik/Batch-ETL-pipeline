@@ -1,6 +1,6 @@
 repo_id,name,full_name,owner,license,language,stars,forks,open_issues,created_at,updated_at,age_years,stars_per_year,forks_per_star
-858127,pandas,pandas-dev/pandas,pandas-dev,"BSD 3-Clause ""New"" or ""Revised"" License",Python,50961,20913,1752,2010-08-24 01:37:33+00:00,2026-12-27 08:19:52+00:00,16.4,3107.0,0.41
-33884891,airflow,apache/airflow,apache,Apache License 2.0,Python,48095,18773,2521,2015-04-13 18:04:58+00:00,2026-12-27 05:29:12+00:00,11.7,4111.0,0.39
-17165658,spark,apache/spark,apache,Apache License 2.0,Scala,44856,29588,1060,2014-02-25 08:00:08+00:00,2026-12-27 04:25:11+00:00,12.8,3504.0,0.66
-2211243,kafka,apache/kafka,apache,Apache License 2.0,Java,34553,15810,790,2011-08-15 18:06:16+00:00,2026-12-27 08:05:34+00:00,15.4,2244.0,0.46
-53548867,dbt,dbt-labs/dbt,dbt-labs,Apache License 2.0,Rust,14366,2748,2157,2016-03-10 02:38:00+00:00,2026-12-27 03:28:09+00:00,10.8,1330.0,0.19
+858127,pandas,pandas-dev/pandas,pandas-dev,"BSD 3-Clause ""New"" or ""Revised"" License",Python,50991,20912,1758,2010-08-24 01:37:33+00:00,2026-12-28 07:24:56+00:00,16.4,3109.0,0.41
+33884891,airflow,apache/airflow,apache,Apache License 2.0,Python,48108,18782,2558,2015-04-13 18:04:58+00:00,2026-12-28 05:48:31+00:00,11.7,4112.0,0.39
+17165658,spark,apache/spark,apache,Apache License 2.0,Scala,44863,29587,1064,2014-02-25 08:00:08+00:00,2026-12-28 05:46:20+00:00,12.8,3505.0,0.66
+2211243,kafka,apache/kafka,apache,Apache License 2.0,Java,34563,15811,788,2011-08-15 18:06:16+00:00,2026-12-28 08:59:45+00:00,15.4,2244.0,0.46
+53548867,dbt,dbt-labs/dbt,dbt-labs,Apache License 2.0,Rust,14372,2747,2172,2016-03-10 02:38:00+00:00,2026-12-28 05:45:53+00:00,10.8,1331.0,0.19

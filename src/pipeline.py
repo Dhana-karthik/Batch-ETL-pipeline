@@ -5,6 +5,8 @@ from transform import transform
 from load import load
 
 def main():
+    logging.info("<--------------------------------------the etl pipeline has began--------------------------------------------------->")
+
     load(transform(extract()))
     logging.info("pipeline finished")
 
